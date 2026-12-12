@@ -46,7 +46,7 @@
           "url": "https://alexbatten.dk/cv",
           "name": "CV | Alex Batten, AI Engineer in Denmark",
           "inLanguage": "en",
-          "dateModified": "2026-10-29T03:15:00+01:00",
+          "dateModified": "2026-12-12T12:35:00+01:00",
           "mainEntity": { "@id": "https://alexbatten.dk/#alex-batten" },
           "isPartOf": { "@id": "https://alexbatten.dk/#website" },
           "hasPart": { "@id": "https://alexbatten.dk/cv#faq" }
@@ -136,7 +136,7 @@
               "name": "Does Alex Batten have experience with Danish tax and accounting integrations?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. At Acconta he implemented VAT reporting to SKAT through the NemVirksomhed (RSU) SOAP interface with WS-Security signing, including the calculation of all 17 VAT return fields. He also built the VAT screens in the Next.js client and connected the integration to SKAT's production gateway. He upgraded SAF-T import and export to the 2.1 schema ahead of the 2027 audit-file mandate and built the backend for bank reconciliation on an open banking feed (Aiia). He leads e-invoicing over NemHandel and Peppol (OIOUBL, Peppol BIS). He ran the access point provider selection and clarified the registration model with the Danish Business Authority. At Acconta he also built integrations for CVR company data from the Danish Business Authority and daily currency rates from Danmarks Nationalbank, and in earlier client work he integrated the EU VIES API for VAT number validation."
+                "text": "Yes. At Acconta he implemented VAT reporting to SKAT through the NemVirksomhed (RSU) SOAP interface with WS-Security signing, including the calculation of all 17 VAT return fields. He also built the VAT screens in the Next.js client and took the integration through to filing via SKAT's production gateway. He upgraded SAF-T import and export to the 2.1 schema ahead of the 2027 audit-file mandate, built the backend for bank reconciliation on an open banking feed (Aiia), and built the annual accounts file for the Danish Business Authority's Regnskab Basis. He built most of the e-invoicing over NemHandel and Peppol (OIOUBL, Peppol BIS), wrote its requirements spec, and ran the access point provider selection. At Acconta he also built the integration for daily currency rates from Danmarks Nationalbank and moved the CVR company-data integration with the Danish Business Authority into its own service, and in earlier client work he integrated the EU VIES API for VAT number validation."
               }
             },
             {
@@ -144,7 +144,7 @@
               "name": "Has Alex Batten worked with Stripe billing?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. He owns Stripe billing end to end at Acconta: subscriptions and seat logic covering proration, credits, plan switching, and yearly plans, along with webhooks, secret hardening, and a working subscription flow prototype in the Next.js client."
+                "text": "Yes. He owns Stripe billing end to end at Acconta: subscriptions and seat logic covering proration, credits, plan switching, and yearly plans, along with webhooks and the subscription page in the Next.js client."
               }
             },
             {
@@ -152,7 +152,7 @@
               "name": "What AI and machine learning experience does Alex Batten have?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Alex Batten is an AI engineer and co-owner at Acconta, where he set up an autonomous AI development agent (an OpenAI dot) and developed its operating prompt from a colleague's first draft. The agent takes GitHub issues and is built to run Codex agents that implement, review, and test each change before a human reviews the pull request. The Alignerr contract is signed and the first assignment is still pending. The agreed scope is the infrastructure behind AI training, evaluation, and deployment pipelines. AI safety work (testing how models handle harmful and sensitive requests) and AI evaluation (assessing model outputs against structured guidelines) for Mercor, where he also did Danish-language annotation (writing prompts and pointing out errors in model responses) until October 2026. Data annotation, prompt engineering, and agentic trajectory design for Outlier across 50+ risk categories. He also publishes three AI-related .NET libraries: Invarix.Guard, Invarix.Guard.Evidence, and Invarix.Gate."
+                "text": "Alex Batten is an AI engineer and co-owner at Acconta. In October 2026 he set up and ran an AI development agent on OpenAI's ChatGPT and Codex that turned GitHub issues into pull requests, splitting the work between separate coder, reviewer, and tester agents. He developed its operating prompt from a colleague's first draft, and every pull request the agent opened was merged after human review. He runs his own development and code review through parallel Claude Code agent sessions. The Alignerr contract is signed and the first assignment is still pending. The agreed scope is the infrastructure behind AI training, evaluation, and deployment pipelines. AI safety work (testing how models handle harmful and sensitive requests) and AI evaluation (assessing model outputs against structured guidelines) for Mercor, where he also did Danish-language annotation (writing prompts and pointing out errors in model responses) until October 2026. Data annotation, prompt engineering, and agentic trajectory design for Outlier across 50+ risk categories. He also publishes three AI-related .NET libraries: Invarix.Guard, Invarix.Guard.Evidence, and Invarix.Gate."
               }
             },
             {
@@ -209,7 +209,7 @@
 
 <main class="privacy-policy-content">
     <h1>Alex Batten, AI Engineer in Denmark</h1>
-    <p>Last updated: <time datetime="2026-10-29">October 29, 2026</time></p>
+    <p>Last updated: <time datetime="2026-12-12">December 12, 2026</time></p>
 
     <p>Alex Batten is a freelance AI engineer in Denmark with a C#/.NET background. He builds AI
     agent guardrails (the Invarix libraries) and Danish tax and e-invoicing integrations (SKAT,
@@ -237,28 +237,32 @@
 
     <h3>AI Engineer &amp; Co-Owner at Acconta (2026&ndash;Present)</h3>
     <p>Building a multi-tenant Danish bookkeeping SaaS across the stack: microservices in ASP.NET
-    Core and EF Core on .NET Aspire and Azure, with OpenAPI/NSwag generated typed clients, and the
-    Next.js client on top. Moved six services onto a shared service base for startup,
-    configuration, health checks, OpenAPI docs, and authorization. Took VAT reporting to SKAT from
-    the 17-field return calculation through to the Next.js screens and SKAT's production gateway.
-    The integration signs its NemVirksomhed (RSU) SOAP calls with WS-Security, using a certificate
-    held in Azure Key Vault. Built the bank reconciliation backend on an open banking feed (Aiia):
-    matches that must sum exactly to the bank line, a reconciliation overview, and an idempotent
-    transaction sync in its own service. Upgraded SAF-T import and export to the 2.1 schema, with
-    tenant isolation and explicit refusal rules, ahead of the 2027 audit-file mandate. Owning
-    Stripe billing end to end: subscriptions and seat logic (proration, credits, plan switching,
-    yearly plans, plan lapses), webhooks, and secret hardening. Built integrations for daily
-    currency rates (Danmarks Nationalbank), CVR company data (Danish Business Authority), and
-    transactional email. Leading e-invoicing over NemHandel and Peppol (OIOUBL, Peppol BIS) and
-    building the service that sends and receives invoices. Wrote the requirements spec, ran the
-    access point provider selection, and clarified the registration model with the Danish Business
-    Authority. Turning the Bookkeeping Act and its executive orders into implementation specs and
-    reviewing the platform's authentication and multi-tenant security. Doing most of the team's
-    in-depth code review. Set up an autonomous AI development agent (an OpenAI dot) that the team
-    assigns GitHub issues to, and developed its operating prompt from a colleague's first draft
-    over seven revisions. The agent is built to hand each change to Codex agents that implement,
-    review, and test it, then open a pull request for human review. Wrote and presented the team's
-    guide to AI-assisted development with Claude Code.</p>
+    Core and EF Core on .NET Aspire and Azure, and the Next.js client on top. Writing many of the
+    specifications the team builds from, including implementation specs from the Bookkeeping Act and
+    its executive orders, and doing in-depth code review across the platform. Built VAT reporting to
+    the Danish Tax Agency (SKAT): the 17-field return calculation, the NemVirksomhed (RSU) SOAP
+    integration with WS-Security signing, and the Next.js screens, through to filing in SKAT's
+    production system. Built most of the e-invoicing over NemHandel and Peppol, backend and client:
+    sending and receiving OIOUBL 2.1 and Peppol BIS 3 invoices and credit notes with retry-safe
+    delivery, business replies, and NemHandel registration. Wrote its requirements spec and ran the
+    selection of an access point provider. Implemented requirements for registered bookkeeping
+    systems, including the September 2026 amendment: a lock on posted documents so corrections go
+    through reversals, and the annual accounts file for the Danish Business Authority's Regnskab
+    Basis. Built the exchange-rate handling for foreign-currency posting, at Danmarks Nationalbank's
+    rate in force or the rate set on the document. Built the bank reconciliation backend on an open
+    banking feed (Aiia): matches that must sum exactly to the bank line, a reconciliation overview,
+    and an idempotent transaction sync. Upgraded SAF-T import and export to the 2.1 schema ahead of
+    the 2027 audit-file mandate. Owning Stripe billing end to end: subscriptions and seat logic
+    (proration, credits, plan switching, yearly plans), webhooks, and the subscription page in the
+    Next.js client. Moved six services onto a shared service base. In October 2026, set up and ran
+    an AI development agent on OpenAI's ChatGPT and Codex that turned GitHub issues into pull
+    requests. Developed its operating prompt from a colleague's first draft: the draft's coder,
+    reviewer, and tester roles became separate agents, every finding and fix had to be proved by
+    running the code, and the agent worked under hard limits on merging and credentials. Every pull
+    request it opened was merged after human review. Now running development and code review through
+    parallel Claude Code agent sessions. Wrote and presented a guide for the team on AI-assisted
+    development with Claude Code in August 2026, followed in December by a second version on working
+    through agent sessions.</p>
     <p><strong>Stack:</strong> C#, .NET Aspire, ASP.NET Core, Entity Framework, Microservices,
     Azure, Stripe, Next.js, NemHandel, Peppol, AI Agents.</p>
 
@@ -446,33 +450,35 @@
     <h3>Does Alex Batten have experience with Danish tax and accounting integrations?</h3>
     <p>Yes. At Acconta he implemented VAT reporting to SKAT through the NemVirksomhed (RSU) SOAP
     interface with WS-Security signing, including the calculation of all 17 VAT return fields. He
-    also built the VAT screens in the Next.js client and connected the integration to SKAT's
-    production gateway. He upgraded SAF-T import and export to the 2.1 schema ahead of the 2027
-    audit-file mandate and built the backend for bank reconciliation on an open banking feed
-    (Aiia). He leads e-invoicing over NemHandel and Peppol (OIOUBL, Peppol BIS). He ran the access
-    point provider selection and clarified the registration model with the Danish Business
-    Authority. At Acconta he also built integrations for CVR company data from the Danish Business
-    Authority and daily currency rates from Danmarks Nationalbank, and in earlier client work he
-    integrated the EU VIES API for VAT number validation.</p>
+    also built the VAT screens in the Next.js client and took the integration through to filing via
+    SKAT's production gateway. He upgraded SAF-T import and export to the 2.1 schema ahead of the
+    2027 audit-file mandate, built the backend for bank reconciliation on an open banking feed
+    (Aiia), and built the annual accounts file for the Danish Business Authority's Regnskab Basis.
+    He built most of the e-invoicing over NemHandel and Peppol (OIOUBL, Peppol BIS), wrote its
+    requirements spec, and ran the access point provider selection. At Acconta he also built the
+    integration for daily currency rates from Danmarks Nationalbank and moved the CVR company-data
+    integration with the Danish Business Authority into its own service, and in earlier client work
+    he integrated the EU VIES API for VAT number validation.</p>
 
     <h3>Has Alex Batten worked with Stripe billing?</h3>
     <p>Yes. He owns Stripe billing end to end at Acconta: subscriptions and seat logic covering
-    proration, credits, plan switching, and yearly plans, along with webhooks, secret hardening,
-    and a working subscription flow prototype in the Next.js client.</p>
+    proration, credits, plan switching, and yearly plans, along with webhooks and the subscription
+    page in the Next.js client.</p>
 
     <h3>What AI and machine learning experience does Alex Batten have?</h3>
-    <p>Alex Batten is an AI engineer and co-owner at Acconta, where he set up an autonomous AI
-    development agent (an OpenAI dot) and developed its operating prompt from a colleague's first
-    draft. The agent takes GitHub issues and is built to run Codex agents that implement, review,
-    and test each change before a human reviews the pull request. The Alignerr contract is signed
-    and the first assignment is still pending. The agreed scope is the infrastructure behind AI
-    training, evaluation, and deployment pipelines. AI safety work (testing how models handle
-    harmful and sensitive requests) and AI evaluation (assessing model outputs against structured
-    guidelines) for Mercor, where he also did Danish-language annotation (writing prompts and
-    pointing out errors in model responses) until October 2026. Data annotation, prompt
-    engineering, and agentic trajectory design for Outlier across 50+ risk categories. He also
-    publishes three AI-related .NET libraries: Invarix.Guard, Invarix.Guard.Evidence, and
-    Invarix.Gate.</p>
+    <p>Alex Batten is an AI engineer and co-owner at Acconta. In October 2026 he set up and ran an
+    AI development agent on OpenAI's ChatGPT and Codex that turned GitHub issues into pull requests,
+    splitting the work between separate coder, reviewer, and tester agents. He developed its
+    operating prompt from a colleague's first draft, and every pull request the agent opened was
+    merged after human review. He runs his own development and code review through parallel Claude
+    Code agent sessions. The Alignerr contract is signed and the first assignment is still pending.
+    The agreed scope is the infrastructure behind AI training, evaluation, and deployment pipelines.
+    AI safety work (testing how models handle harmful and sensitive requests) and AI evaluation
+    (assessing model outputs against structured guidelines) for Mercor, where he also did
+    Danish-language annotation (writing prompts and pointing out errors in model responses) until
+    October 2026. Data annotation, prompt engineering, and agentic trajectory design for Outlier
+    across 50+ risk categories. He also publishes three AI-related .NET libraries: Invarix.Guard,
+    Invarix.Guard.Evidence, and Invarix.Gate.</p>
 
     <h3>What software has Alex Batten published?</h3>
     <p>Three NuGet packages. Invarix.Guard is a plug-and-play AI safety library for .NET covering

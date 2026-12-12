@@ -140,32 +140,36 @@ const CONTENT_EN = {
                     <span class="entry-date">2026–Present</span>
                 </div>
                 <p>Building a multi-tenant Danish bookkeeping SaaS across the stack: microservices
-                in ASP.NET Core and EF Core on .NET Aspire and Azure, with OpenAPI/NSwag generated
-                typed clients, and the Next.js client on top. Moved six services onto a shared
-                service base for startup, configuration, health checks, OpenAPI docs, and
-                authorization. Took VAT reporting to SKAT from the 17-field return calculation
-                through to the Next.js screens and SKAT's production gateway. The integration signs
-                its NemVirksomhed (RSU) SOAP calls with WS-Security, using a certificate held in
-                Azure Key Vault. Built the bank reconciliation backend on an open banking feed
-                (Aiia): matches that must sum exactly to the bank line, a reconciliation overview,
-                and an idempotent transaction sync in its own service. Upgraded SAF-T import and
-                export to the 2.1 schema, with tenant isolation and explicit refusal rules, ahead of
-                the 2027 audit-file mandate. Owning Stripe billing end to end: subscriptions and
-                seat logic (proration, credits, plan switching, yearly plans, plan lapses),
-                webhooks, and secret hardening. Built integrations for daily currency rates
-                (Danmarks Nationalbank), CVR company data (Danish Business Authority), and
-                transactional email. Leading e-invoicing over NemHandel and Peppol (OIOUBL, Peppol
-                BIS) and building the service that sends and receives invoices. Wrote the
-                requirements spec, ran the access point provider selection, and clarified the
-                registration model with the Danish Business Authority. Turning the Bookkeeping Act
-                and its executive orders into implementation specs and reviewing the platform's
-                authentication and multi-tenant security. Doing most of the team's in-depth code
-                review. Set up an autonomous AI development agent (an OpenAI dot) that the team
-                assigns GitHub issues to, and developed its operating prompt from a colleague's
-                first draft over seven revisions. The agent is built to hand each change to Codex
-                agents that implement, review, and test it, then open a pull request for human
-                review. Wrote and presented the team's guide to AI-assisted development with Claude
-                Code.</p>
+                in ASP.NET Core and EF Core on .NET Aspire and Azure, and the Next.js client on top.
+                Writing many of the specifications the team builds from, including implementation
+                specs from the Bookkeeping Act and its executive orders, and doing in-depth code
+                review across the platform. Built VAT reporting to the Danish Tax Agency (SKAT): the
+                17-field return calculation, the NemVirksomhed (RSU) SOAP integration with
+                WS-Security signing, and the Next.js screens, through to filing in SKAT's production
+                system. Built most of the e-invoicing over NemHandel and Peppol, backend and client:
+                sending and receiving OIOUBL 2.1 and Peppol BIS 3 invoices and credit notes with
+                retry-safe delivery, business replies, and NemHandel registration. Wrote its
+                requirements spec and ran the selection of an access point provider. Implemented
+                requirements for registered bookkeeping systems, including the September 2026
+                amendment: a lock on posted documents so corrections go through reversals, and the
+                annual accounts file for the Danish Business Authority's Regnskab Basis. Built the
+                exchange-rate handling for foreign-currency posting, at Danmarks Nationalbank's rate
+                in force or the rate set on the document. Built the bank reconciliation backend on
+                an open banking feed (Aiia): matches that must sum exactly to the bank line, a
+                reconciliation overview, and an idempotent transaction sync. Upgraded SAF-T import
+                and export to the 2.1 schema ahead of the 2027 audit-file mandate. Owning Stripe
+                billing end to end: subscriptions and seat logic (proration, credits, plan
+                switching, yearly plans), webhooks, and the subscription page in the Next.js client.
+                Moved six services onto a shared service base. In October 2026, set up and ran an AI
+                development agent on OpenAI's ChatGPT and Codex that turned GitHub issues into pull
+                requests. Developed its operating prompt from a colleague's first draft: the draft's
+                coder, reviewer, and tester roles became separate agents, every finding and fix had
+                to be proved by running the code, and the agent worked under hard limits on merging
+                and credentials. Every pull request it opened was merged after human review. Now
+                running development and code review through parallel Claude Code agent sessions.
+                Wrote and presented a guide for the team on AI-assisted development with Claude Code
+                in August 2026, followed in December by a second version on working through agent
+                sessions.</p>
                 <div style="margin-top:8px">
                     <span class="tag">C#</span>
                     <span class="tag">.NET Aspire</span>
@@ -739,34 +743,39 @@ const CONTENT_DA = {
                     <span class="entry-date">2026–nu</span>
                 </div>
                 <p>Bygger en multi-tenant SaaS-platform til dansk bogføring på tværs af hele
-                stakken: mikroservices i ASP.NET Core og EF Core på .NET Aspire og Azure, med typede
-                klienter genereret via OpenAPI/NSwag, og Next.js-klienten ovenpå. Har flyttet seks
-                services over på en fælles servicebase til opstart, konfiguration, health checks,
-                OpenAPI-dokumentation og autorisation. Har bygget momsindberetningen til SKAT fra
-                ende til anden: beregningen af de 17 felter i momsangivelsen, integrationen mod
-                NemVirksomheds (RSU) SOAP-grænseflade med WS-Security-signering, skærmbillederne i
-                Next.js og forbindelsen til SKATs produktionsgateway, med signeringscertifikatet i
-                Azure Key Vault. Har bygget backenden til bankafstemning på et open banking-feed
-                (Aiia): matchede posteringer, der tilsammen skal gå præcist op med bankposteringen,
-                et afstemningsoverblik og en idempotent synkronisering af transaktioner, der kører i
-                sin egen service. Har opgraderet SAF-T-import og -eksport til 2.1-skemaet, med
-                adskillelse mellem tenants og eksplicitte afvisningsregler, forud for kravet om
-                standardiseret regnskabsfil i 2027. Har det fulde ansvar for Stripe-betalinger:
-                abonnementer og licenslogik pr. bruger (proration, kreditter, planskift,
-                årsabonnementer, bortfaldne abonnementer), webhooks og hærdning af hemmeligheder.
-                Har bygget integrationer til daglige valutakurser (Nationalbanken), virksomhedsdata
-                via CVR (Erhvervsstyrelsen) og transaktionelle e-mails. Leder arbejdet med
-                e-fakturering via NemHandel og Peppol (OIOUBL, Peppol BIS) og bygger servicen, der
-                sender og modtager fakturaerne. Har skrevet kravspecifikationen, stået for valget af
-                accesspoint-leverandør og afklaret registreringsmodellen med Erhvervsstyrelsen.
-                Omsætter bogføringsloven og de tilhørende bekendtgørelser til tekniske
-                kravspecifikationer og gennemgår platformens autentificering og sikkerhed på tværs
-                af tenants. Står for det meste af teamets grundige code review. Har opsat en autonom
-                AI-udviklingsagent (en OpenAI-dot), som teamet tildeler GitHub-issues, og har
-                udviklet agentens styringsprompt fra en kollegas første udkast gennem syv
-                revisioner. Agenten er bygget til at lade Codex-agenter implementere, reviewe og
-                teste hver ændring og derefter åbne en pull request til review hos et menneske. Har
-                skrevet og præsenteret teamets guide til AI-assisteret udvikling med Claude Code.</p>
+                stakken: mikroservices i ASP.NET Core og EF Core på .NET Aspire og Azure og
+                Next.js-klienten ovenpå. Skriver mange af de specifikationer, teamet bygger efter,
+                herunder tekniske kravspecifikationer ud fra bogføringsloven og de tilhørende
+                bekendtgørelser, og laver grundigt code review på tværs af platformen. Har bygget
+                momsindberetningen til SKAT: beregningen af de 17 felter i momsangivelsen,
+                integrationen mod NemVirksomheds (RSU) SOAP-grænseflade med WS-Security-signering og
+                skærmbillederne i Next.js, helt frem til indberetning gennem SKATs
+                produktionssystem. Har bygget det meste af e-faktureringen via NemHandel og Peppol i
+                både backend og klient: afsendelse og modtagelse af fakturaer og kreditnotaer i
+                OIOUBL 2.1 og Peppol BIS 3 med levering, der tåler genforsøg, forretningssvar og
+                registrering i NemHandelsregistret. Har skrevet kravspecifikationen og stået for
+                valget af accesspoint-leverandør. Har implementeret krav til registrerede
+                bogføringssystemer, også fra ændringen i september 2026: en lås på bogførte
+                dokumenter og posteringer, så rettelser sker ved tilbageførsel, og årsregnskabsfilen
+                til Erhvervsstyrelsens Regnskab Basis. Har bygget kurshåndteringen til bogføring i
+                fremmed valuta, så bilag bogføres til Nationalbankens gældende kurs eller kursen på
+                bilaget. Har bygget backenden til bankafstemning på et open banking-feed (Aiia):
+                matchede posteringer, der tilsammen skal stemme præcist med bankposteringen, et
+                afstemningsoverblik og en idempotent synkronisering af transaktioner. Har opgraderet
+                SAF-T-import og -eksport til 2.1-skemaet forud for kravet om standardiseret
+                regnskabsfil i 2027. Har det fulde ansvar for Stripe-betalinger: abonnementer og
+                licenslogik pr. bruger (forholdsmæssig afregning, kreditering, planskift,
+                årsabonnementer), webhooks og abonnementssiden i Next.js-klienten. Har flyttet seks
+                services over på en fælles servicebase. Opsatte og drev i oktober 2026 en
+                AI-udviklingsagent på OpenAIs ChatGPT og Codex, der førte GitHub-issues helt frem
+                til pull requests. Udviklede agentens styringsprompt ud fra en kollegas første
+                udkast: udkastets roller til kode, review og test blev til separate agenter, hvert
+                fund og hver rettelse skulle eftervises ved en faktisk kørsel, og agenten arbejdede
+                inden for faste grænser for merging og adgangsoplysninger. Alle pull requests, som
+                agenten åbnede, blev merget efter menneskelig gennemgang. Arbejder nu med udvikling
+                og code review i parallelle Claude Code-agentsessioner. Skrev og præsenterede i
+                august 2026 en guide til teamet om AI-assisteret udvikling med Claude Code og fulgte
+                den i december op med en ny version om arbejdet gennem agentsessioner.</p>
                 <div style="margin-top:8px">
                     <span class="tag">C#</span>
                     <span class="tag">.NET Aspire</span>

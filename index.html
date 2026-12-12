@@ -73,7 +73,7 @@
           "mainEntity": { "@id": "https://alexbatten.dk/#alex-batten" },
           "about": { "@id": "https://alexbatten.dk/#alex-batten" },
           "inLanguage": "en",
-          "dateModified": "2026-10-29T03:15:00+01:00",
+          "dateModified": "2026-12-12T12:35:00+01:00",
           "relatedLink": "https://alexbatten.dk/cv"
         },
         {
@@ -214,33 +214,37 @@
             <article>
                 <h3>AI Engineer &amp; Co-Owner at Acconta (2026–Present)</h3>
                 <p>Building a multi-tenant Danish bookkeeping SaaS across the stack: microservices
-                in ASP.NET Core and EF Core on .NET Aspire and Azure, with OpenAPI/NSwag generated
-                typed clients, and the Next.js client on top. Moved six services onto a shared
-                service base for startup, configuration, health checks, OpenAPI docs, and
-                authorization. Took VAT reporting to SKAT from the 17-field return calculation
-                through to the Next.js screens and SKAT's production gateway. The integration signs
-                its NemVirksomhed (RSU) SOAP calls with WS-Security, using a certificate held in
-                Azure Key Vault. Built the bank reconciliation backend on an open banking feed
-                (Aiia): matches that must sum exactly to the bank line, a reconciliation overview,
-                and an idempotent transaction sync in its own service. Upgraded SAF-T import and
-                export to the 2.1 schema, with tenant isolation and explicit refusal rules, ahead of
-                the 2027 audit-file mandate. Owning Stripe billing end to end: subscriptions and
-                seat logic (proration, credits, plan switching, yearly plans, plan lapses),
-                webhooks, and secret hardening. Built integrations for daily currency rates
-                (Danmarks Nationalbank), CVR company data (Danish Business Authority), and
-                transactional email. Leading e-invoicing over NemHandel and Peppol (OIOUBL, Peppol
-                BIS) and building the service that sends and receives invoices. Wrote the
-                requirements spec, ran the access point provider selection, and clarified the
-                registration model with the Danish Business Authority. Turning the Bookkeeping Act
-                and its executive orders into implementation specs and reviewing the platform's
-                authentication and multi-tenant security. Doing most of the team's in-depth code
-                review. Set up an autonomous AI development agent (an OpenAI dot) that the team
-                assigns GitHub issues to, and developed its operating prompt from a colleague's
-                first draft over seven revisions. The agent is built to hand each change to Codex
-                agents that implement, review, and test it, then open a pull request for human
-                review. Wrote and presented the team's guide to AI-assisted development with Claude
-                Code. Stack: C#, .NET Aspire, ASP.NET Core, Entity Framework, Microservices, Azure,
-                Stripe, Next.js, NemHandel, Peppol, AI Agents.</p>
+                in ASP.NET Core and EF Core on .NET Aspire and Azure, and the Next.js client on top.
+                Writing many of the specifications the team builds from, including implementation
+                specs from the Bookkeeping Act and its executive orders, and doing in-depth code
+                review across the platform. Built VAT reporting to the Danish Tax Agency (SKAT): the
+                17-field return calculation, the NemVirksomhed (RSU) SOAP integration with
+                WS-Security signing, and the Next.js screens, through to filing in SKAT's production
+                system. Built most of the e-invoicing over NemHandel and Peppol, backend and client:
+                sending and receiving OIOUBL 2.1 and Peppol BIS 3 invoices and credit notes with
+                retry-safe delivery, business replies, and NemHandel registration. Wrote its
+                requirements spec and ran the selection of an access point provider. Implemented
+                requirements for registered bookkeeping systems, including the September 2026
+                amendment: a lock on posted documents so corrections go through reversals, and the
+                annual accounts file for the Danish Business Authority's Regnskab Basis. Built the
+                exchange-rate handling for foreign-currency posting, at Danmarks Nationalbank's rate
+                in force or the rate set on the document. Built the bank reconciliation backend on
+                an open banking feed (Aiia): matches that must sum exactly to the bank line, a
+                reconciliation overview, and an idempotent transaction sync. Upgraded SAF-T import
+                and export to the 2.1 schema ahead of the 2027 audit-file mandate. Owning Stripe
+                billing end to end: subscriptions and seat logic (proration, credits, plan
+                switching, yearly plans), webhooks, and the subscription page in the Next.js client.
+                Moved six services onto a shared service base. In October 2026, set up and ran an AI
+                development agent on OpenAI's ChatGPT and Codex that turned GitHub issues into pull
+                requests. Developed its operating prompt from a colleague's first draft: the draft's
+                coder, reviewer, and tester roles became separate agents, every finding and fix had
+                to be proved by running the code, and the agent worked under hard limits on merging
+                and credentials. Every pull request it opened was merged after human review. Now
+                running development and code review through parallel Claude Code agent sessions.
+                Wrote and presented a guide for the team on AI-assisted development with Claude Code
+                in August 2026, followed in December by a second version on working through agent
+                sessions. Stack: C#, .NET Aspire, ASP.NET Core, Entity Framework, Microservices,
+                Azure, Stripe, Next.js, NemHandel, Peppol, AI Agents.</p>
             </article>
             <article>
                 <h3>AI Safety Expert at Mercor (Contract, 2026–Present)</h3>
@@ -576,7 +580,7 @@
     </footer>
 
     <script src="posts.js?v=2"></script>
-    <script src="content.js?v=28"></script>
+    <script src="content.js?v=29"></script>
     <script src="freelance.js?v=4"></script>
     <script src="back.js?v=1"></script>
     <script src="chat.js?v=3"></script>
